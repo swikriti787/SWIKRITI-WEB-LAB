@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> eStore: Homepage</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+        <div id="header">
+            <div id="logo">
+                <img src="logo.png" title="eStore"/>
+            </div>
+        <div id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+             <a href="product.html">Products</a>
+
+        </div>
+        <div id="login_reg_panel">
+            <a href="login.html">Log In</a>
+            <a href="register.html">Register</a>
+        </div>
+        </div>
+        <div class="login_container">
+            <div id="login_form">
+                <form action="login_process.php" method="post">
+                <div>
+                    <label>Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your user-name"/>   
+                </div>
+                <div>
+                    <label>Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required/>   
+                </div>
+
+                <div class="Remember">
+                    <label>Remember Me</label>
+                    <input type="checkbox" name="Remember"/>
+                </div>
+
+                <div>
+                    <input type="submit" id="login_btn" value="login" />   
+                </div>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

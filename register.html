@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> eStore: Homepage</title>
+        <link rel="stylesheet" href="style.css">
+        <script>
+            function validate(){
+                let First_name= document.getElementById("First_name").value;
+                if(First_name ==""){
+                document.getElementById("First_name_error").innerText="please enter your name"
+                return false;
+            }
+                let Last_name= document.getElementById("Last_name").value;
+                if(Last_name ==""){
+                document.getElementById("Last_name_error").innerText="please enter your name"
+                return false;
+                }
+                let Email= document.getElementById("Email").value;
+                if(Email ==""){
+                document.getElementById("Email_error").innerText="please enter your email"
+                return false;
+                }
+                let Password= document.getElementById("Password").value;
+                if(Password =="" ){
+                document.getElementById("Password_error").innerText="please enter your password"
+                return false;
+                }
+                if(Password.length < 6 ){
+                document.getElementById("Password_error").innerText="must be atleast 6 characters"
+                return false;
+                }
+            return true;
+        }
+        </script>
+        <style>
+            .validation_error{
+                color:red;
+                font-size: 15px;
+            }
+        </style>
+    </head>
+    <body>
+
+        
+        <div id="header">
+            <div id="logo">
+                <img src="logo.png" title="eStore"/>
+        </div>
+        <div id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="product.html">Products</a>
+
+        </div>
+        <div id="login_reg_panel">
+            <a href="login.html">Log In</a>
+            <a href="register.html">Register</a>
+        </div>
+        </div>
+        <div class="register_container">
+            <div id="register_form">
+                <form action="register_process.php" method="post" onsubmit="return validate()">
+                <div>
+                    <label>Firstname</label>
+                    <input type="text" name="First_name" id="First_name"/>
+                    <span class="validation_error" id="First_name_error">
+                    </span>
+                </div>
+                <div>
+                    <label>Lastname</label>
+                    <input type="text" name="Last_name" id="Last_name"/>
+                    <span class="validation_error" id="Last_name_error"></span>
+                </div>
+                <div>
+                    <label>Email</label>
+                    <input type="Email" name="Email" id="Email"/>
+                    <span class="validation_error" id="Email_error"></span>
+                </div>
+                <div>
+                    <label>Password</label>
+                     <input type="Password" name="Password" id="Password"/>
+                     <span class="validation_error" id="Password_error"></span>
+                </div>
+
+                <div class="Remember">
+                    <label>Remember Me</label>
+                    <input type="checkbox" name="Remember"/>
+                </div>
+
+                <div class="condition">
+                    <p>Do you accept terms and conditions ?</p>
+                     <input type="radio" name="term1" value="1"/><label>Yes</label>
+                     <input type="radio" name="term1" value="0"/><label>No</label>
+                </div>
+                <div>
+                    <input type="submit" value="Register Now " Id="register_btn"/>
+                </div> 
+            </div>
+        </div>
+    
+    </form>    
+</div>
+</body>
+</html>
